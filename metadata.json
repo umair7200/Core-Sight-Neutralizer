@@ -1,0 +1,7 @@
+{
+  "name": "Core-Sight Neutralizer",
+  "description": "A high-end forensic application designed to detect and reverse digital manipulations in visual media using advanced AI vision models.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
